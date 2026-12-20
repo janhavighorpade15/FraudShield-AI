@@ -1,0 +1,86 @@
+{
+  "dataset": "Independent simulated scenario stress suite; 18 transactions/scenario, cold start; not a generalization estimate",
+  "scenarios": {
+    "normal": {
+      "n": 18,
+      "positives": 0,
+      "alerts": 0,
+      "fp": 0,
+      "fn": 0,
+      "max_micro": 0.2109110640066741,
+      "mean_anomaly": 0.9379100529100529
+    },
+    "subscription": {
+      "n": 18,
+      "positives": 0,
+      "alerts": 0,
+      "fp": 0,
+      "fn": 0,
+      "max_micro": 0.0,
+      "mean_anomaly": 0.7818650793650793
+    },
+    "large": {
+      "n": 18,
+      "positives": 18,
+      "alerts": 18,
+      "fp": 0,
+      "fn": 0,
+      "max_micro": 1.0,
+      "mean_anomaly": 0.9936309523809523
+    },
+    "micro": {
+      "n": 18,
+      "positives": 16,
+      "alerts": 15,
+      "fp": 0,
+      "fn": 1,
+      "max_micro": 1.0,
+      "mean_anomaly": 0.9803373015873016
+    },
+    "depletion": {
+      "n": 18,
+      "positives": 16,
+      "alerts": 18,
+      "fp": 2,
+      "fn": 0,
+      "max_micro": 0.0,
+      "mean_anomaly": 0.9828439153439152
+    },
+    "shift": {
+      "n": 18,
+      "positives": 9,
+      "alerts": 14,
+      "fp": 5,
+      "fn": 0,
+      "max_micro": 0.8351923080674319,
+      "mean_anomaly": 0.9761309523809525
+    },
+    "network": {
+      "n": 18,
+      "positives": 16,
+      "alerts": 11,
+      "fp": 0,
+      "fn": 5,
+      "max_micro": 0.0,
+      "mean_anomaly": 0.9548743386243387
+    },
+    "unknown": {
+      "n": 18,
+      "positives": 12,
+      "alerts": 15,
+      "fp": 3,
+      "fn": 0,
+      "max_micro": 0.0,
+      "mean_anomaly": 0.9920304232804232
+    },
+    "benign_micro": {
+      "n": 18,
+      "positives": 0,
+      "alerts": 15,
+      "fp": 15,
+      "fn": 0,
+      "max_micro": 1.0,
+      "mean_anomaly": 0.9816071428571429
+    }
+  }
+}

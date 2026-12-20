@@ -1,0 +1,53 @@
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment variables
+.env
+.env.local
+
+# Local databases
+data/*.db
+data/*.db-*
+data/*.sqlite*
+
+# External datasets and large models
+data/paysim/
+models/*paysim*.joblib
+
+# Private documentation
+LEARNING_GUIDE.md
+INTERVIEW_GUIDE.md
+IMPLEMENTATION_REPORT.md
+
+# Generated logs
+*.log
+
+# Archives
+*.zip
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Exclude license
+/LICENSE
+
+# Keep only the main dashboard screenshot
+assets/*-screenshot.png
+!assets/overview-screenshot.png
+
+# Extra UI testing logs
+reports/ui_browser_final.txt
+reports/ui_widget_smoke_test.txt
+
+# Optional contribution guidelines
+CONTRIBUTING.md
