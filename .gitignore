@@ -51,3 +51,11 @@ reports/ui_widget_smoke_test.txt
 
 # Optional contribution guidelines
 CONTRIBUTING.md
+
+.dockerignore
+.env.example
+.gitignore
+Dockerfile
+README.md
+docker-compose.yml
+requirements.txt
